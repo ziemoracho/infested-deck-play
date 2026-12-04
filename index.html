@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Infested Deck (web test)</title>
+    <link rel="shortcut icon" href="TemplateData/favicon.ico">
+    <style>
+      html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+      #stage { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; background: #000; }
+      #unity-canvas { display: block; background: #000; outline: none; }
+      #loading { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(60vw, 420px);
+                 font: 13px/1.4 Consolas, Menlo, monospace; color: #7fe3dc; text-align: center; letter-spacing: 0.2em; }
+      #bar { margin-top: 12px; height: 4px; background: #12302e; }
+      #bar-fill { height: 100%; width: 0; background: #2fd6cc; transition: width 0.15s linear; }
+      #hud { position: fixed; left: 8px; bottom: 6px; font: 11px Consolas, Menlo, monospace; color: #8fe9b0; opacity: 0.7;
+             pointer-events: none; text-shadow: 0 0 3px #000, 0 0 3px #000; white-space: pre; }
+      #fullscreen { position: fixed; right: 8px; bottom: 6px; padding: 4px 10px; font: 11px Consolas, Menlo, monospace;
+                    letter-spacing: 0.15em; color: #7fe3dc; background: rgba(0, 20, 20, 0.6); border: 1px solid #2a6f6a;
+                    cursor: pointer; opacity: 0.7; }
+      #fullscreen:hover { opacity: 1; }
+      #warning { position: fixed; left: 50%; top: 8px; transform: translateX(-50%); font: 13px sans-serif; z-index: 5; display: none; }
+    </style>
+  </head>
+  <body>
+    <div id="stage"><canvas id="unity-canvas" width="960" height="540" tabindex="-1"></canvas></div>
+    <div id="loading">LOADING<div id="bar"><div id="bar-fill"></div></div></div>
+    <div id="warning"></div>
+    <div id="hud"></div>
+    <button id="fullscreen" type="button">FULLSCREEN</button>
+    <script>
+      // The game is drawn at a size this page chooses, not at the screen's full resolution:
+      //  - the picture keeps 16:9 and fills the window (the browser stretches it),
+      //  - it is never drawn taller than MAX_HEIGHT pixels,
+      //  - when the frame rate stays low, the drawn size steps down by itself and stays down.
+      // Address options for testing: ?maxh=720 (limit), ?scale=0.7 (fixed step, no automatic change), ?hud=0 (hide numbers).
+      var canvas = document.getElementById("unity-canvas");
+      var hud = document.getElementById("hud");
+      var query = new URLSearchParams(location.search);
+      var MAX_HEIGHT = Math.max(360, parseInt(query.get("maxh"), 10) || 1080);
+      var STEPS = [1, 0.85, 0.7, 0.6, 0.5];
+      var LOW_FPS = 40;            // below this for two measuring windows in a row, step down
+      var WINDOW_MS = 3000;
+      var fixedScale = parseFloat(query.get("scale"));
+      var automatic = !(fixedScale > 0);
+      var step = 0;
+      try { if (automatic) step = Math.min(STEPS.length - 1, parseInt(localStorage.getItem("renderStep"), 10) || 0); } catch (e) {}
+      if (query.get("hud") === "0") hud.style.display = "none";
+
+      function fit() {
+        var cssWidth = Math.min(window.innerWidth, window.innerHeight * 16 / 9);
+        var cssHeight = cssWidth * 9 / 16;
+        canvas.style.width = Math.floor(cssWidth) + "px";
+        canvas.style.height = Math.floor(cssHeight) + "px";
+        var density = Math.min(window.devicePixelRatio || 1, MAX_HEIGHT / cssHeight);
+        var quality = automatic ? STEPS[step] : Math.min(1, fixedScale);
+        var width = Math.max(480, Math.round(cssWidth * density * quality));
+        var height = Math.round(width * 9 / 16);
+        // Setting the size clears the picture and makes the game rebuild its buffers, so only when it changed.
+        if (canvas.width !== width || canvas.height !== height) { canvas.width = width; canvas.height = height; }
+      }
+      window.addEventListener("resize", fit);
+      document.addEventListener("fullscreenchange", fit);
+      fit();
+
+      // Frame rate: shown in the corner, and used to step the drawn size down on slow machines.
+      var running = false, startedAt = 0, frames = 0, shownAt = performance.now(), windowFrames = 0, windowAt = performance.now();
+      var lowWindows = 0, lastFrame = performance.now();
+      function tick(now) {
+        requestAnimationFrame(tick);
+        var gap = now - lastFrame;
+        lastFrame = now;
+        frames++;
+        if (now - shownAt >= 1000) {
+          var fps = Math.round(frames * 1000 / (now - shownAt));
+          hud.textContent = fps + " fps  " + canvas.width + "x" + canvas.height + (automatic && step ? "  auto " + STEPS[step] : "");
+          frames = 0;
+          shownAt = now;
+        }
+        // A long gap is a loading pause or a hidden tab, not a slow machine: start the window again.
+        if (gap > 400 || document.hidden) { windowFrames = 0; windowAt = now; lowWindows = 0; return; }
+        windowFrames++;
+        if (now - windowAt >= WINDOW_MS) {
+          var average = windowFrames * 1000 / (now - windowAt);
+          windowFrames = 0;
+          windowAt = now;
+          if (!running || !automatic || now - startedAt < 15000) return;
+          lowWindows = average < LOW_FPS ? lowWindows + 1 : 0;
+          if (lowWindows >= 2 && step < STEPS.length - 1) {
+            step++;
+            lowWindows = 0;
+            try { localStorage.setItem("renderStep", String(step)); } catch (e) {}
+            fit();
+          }
+        }
+      }
+      requestAnimationFrame(tick);
+
+      document.getElementById("fullscreen").onclick = function () {
+        if (document.fullscreenElement) { document.exitFullscreen(); return; }
+        var request = document.documentElement.requestFullscreen();
+        // The game closes windows with Esc; in fullscreen let the game have the key (hold Esc to leave). Chromium only.
+        if (request && request.then && navigator.keyboard && navigator.keyboard.lock) {
+          request.then(function () { navigator.keyboard.lock(["Escape"]).catch(function () {}); }).catch(function () {});
+        }
+        canvas.focus();
+      };
+
+      function showBanner(message, type) {
+        var box = document.getElementById("warning");
+        var line = document.createElement("div");
+        line.textContent = message;
+        line.style.cssText = "padding:8px 12px;color:#000;background:" + (type === "error" ? "#ff5a4f" : "#ffd24a");
+        box.appendChild(line);
+        box.style.display = "block";
+        if (type !== "error") setTimeout(function () { box.removeChild(line); if (!box.children.length) box.style.display = "none"; }, 6000);
+      }
+
+      var buildUrl = "Build";
+      var config = {
+        arguments: [],
+        dataUrl: buildUrl + "/build.data.unityweb",
+        frameworkUrl: buildUrl + "/build.framework.js.unityweb",
+        codeUrl: buildUrl + "/build.wasm.unityweb",
+        streamingAssetsUrl: "StreamingAssets",
+        companyName: "Madcore Games",
+        productName: "Infested Deck",
+        productVersion: "0.2.0",
+        showBanner: showBanner,
+        // This page sizes the picture (see fit above); the engine must not match it to the screen by itself.
+        matchWebGLToCanvasSize: false,
+        // Save files written by the game are kept in the browser between visits.
+        autoSyncPersistentDataPath: true,
+      };
+
+      var loader = document.createElement("script");
+      loader.src = buildUrl + "/build.loader.js";
+      loader.onload = function () {
+        createUnityInstance(canvas, config, function (progress) {
+          document.getElementById("bar-fill").style.width = Math.round(100 * progress) + "%";
+        }).then(function (instance) {
+          window.unityInstance = instance;
+          document.getElementById("loading").style.display = "none";
+          running = true;
+          startedAt = performance.now();
+          fit();
+        }).catch(function (message) {
+          showBanner(String(message), "error");
+        });
+      };
+      document.body.appendChild(loader);
+    </script>
+  </body>
+</html>

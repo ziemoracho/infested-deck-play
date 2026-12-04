@@ -1,0 +1,321 @@
+<linker>
+  <assembly fullname="Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="CardRaiders.App.CombatLifetimeScope" preserve="all" />
+    <type fullname="CardRaiders.App.GameLifetimeScope" preserve="all" />
+    <type fullname="CardRaiders.App.HubLifetimeScope" preserve="all" />
+    <type fullname="CardRaiders.App.MainMenuLifetimeScope" preserve="all" />
+    <type fullname="CardRaiders.App.RaidLifetimeScope" preserve="all" />
+    <type fullname="CardRaiders.Presentation.BugReports.BugReportView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Cards.CardActionBoxView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Cards.CardChoiceView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Cards.CardDetailsWindow" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Cards.CardDragTilt" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Cards.CardDropAreaView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Cards.CardFrameMeshEffect" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Cards.CardGridSectionView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Cards.CardGridView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Cards.CardOfferView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Cards.CardSelectionView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Cards.CardSelectionWindow" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Cards.CardSlotLabelView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Cards.CardSlotView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Cards.CardView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Cards.CraftingCardView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Cards.DeckAndDiscardWindow" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Cards.DurabilityMeterView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Combat.CombatEndTurnButtonView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Combat.CombatFeedbackView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Combat.CombatInstructionsView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Combat.CombatResourceBarView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Combat.CombatScreenView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Combat.CombatVictoryView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Combat.EnemyFigureView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Combat.EnemyHealthView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Combat.EnemyRowView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Combat.EnemyStaminaView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Combat.EnemyView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Combat.HandView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Combat.IntentCardView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Combat.PileView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Combat.PlayerHealthView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Combat.PlayerModifiersView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Common.AmbientBackgroundView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Common.ButtonView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Common.ClickRelayView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Common.ConfirmDialogWindow" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Common.HoverRelayView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Common.KeyHintsPin" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Common.KeyHintView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Common.LowHealthVeinsView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Common.ModifierStripView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Common.ModifierView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Common.NotificationView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Common.PanelAccentView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Common.RaidResourcesView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Common.RandomBackgroundView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Common.ResourceCounterView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Common.ResourceIconView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Common.ScreenHeaderView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Common.SectionHeaderView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Common.ShapeOutlineMeshEffect" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Common.SkinnedSpriteMeshEffect" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Common.TooltipView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Crafting.BenchBuildWindow" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Crafting.BenchTabView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Crafting.CraftingBenchListView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Crafting.CraftingRecipePanelView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Crafting.CraftingRecipesPanelView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Crafting.CraftingWindow" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Crafting.GetMissingCardsWindow" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Crafting.MissingCardHintView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Crafting.MissingCardOptionView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Crafting.MissingCardView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Crafting.RarityPipsView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Crafting.RecipeLockView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Hub.CashCounterView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Hub.HubMenuView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Hub.HubScreenView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Hub.LoadoutDeckPanelView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Hub.LoadoutFeedbackView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Hub.LoadoutStashPanelView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Hub.LoadoutWindow" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Hub.StartRaidView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Hub.StashTabsView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Hub.StashWindow" preserve="all" />
+    <type fullname="CardRaiders.Presentation.MainMenu.MainMenuScreenView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Map.ArmyTooltipMemberView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Map.ArmyTooltipView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Map.MapBackpackButtonView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Map.MapEndTurnButtonView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Map.MapEnemyPinView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Map.MapHudView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Map.MapLineView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Map.MapMarkerView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Map.MapRoomLightView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Map.MapRoomView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Map.MapScreenView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Map.MapSirenClock" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Map.MapView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Map.MapViewport" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Map.MapWireframe" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Map.RoomActionRowView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Map.RoomPanelView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Raid.BackpackPanelView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Raid.EventSelectionWindow" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Raid.InventoryWindow" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Raid.LootOfferPanelView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Raid.LootWindow" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Raid.RaidResultWindow" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Raid.SurvivorTalkAnswerView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Raid.SurvivorTalkCardView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Raid.SurvivorTalkReceivedView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Raid.SurvivorTalkWindow" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Raid.UpgradeBackpackView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Raid.UpgradeOfferPanelView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Raid.UpgradeWindow" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Settings.SettingsButtonView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Settings.SettingsSliderRow" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Settings.SettingsToggleRow" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Settings.SettingsWindow" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Skills.LevelCounterView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Skills.SkillTreeWindow" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Tips.TipCornerMarks" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Tips.TipLeader" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Tips.TipOverlayView" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Tips.TipSpotlightGraphic" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Vfx.VfxAlignToVelocity" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Vfx.VfxEffect" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Vfx.VfxLayerView" preserve="all" />
+    <type fullname="Madcore.WindowSystem.ModalWindowAnimator" preserve="all" />
+    <type fullname="Madcore.WindowSystem.WindowCloseButton" preserve="all" />
+    <type fullname="Madcore.WindowSystem.WindowContainer" preserve="all" />
+    <type fullname="Madcore.WindowSystem.WindowFade" preserve="all" />
+    <type fullname="CardRaiders.Presentation.Skills.SkillTreeArt" preserve="nothing" serialized="true" />
+    <type fullname="CardRaiders.Presentation.Combat.CombatScreenView/HudPart" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Coffee.UIParticle, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Coffee.UIExtensions.UIParticle" preserve="all" />
+  </assembly>
+  <assembly fullname="Configs.Gameplay, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="CardRaiders.Configs.Gameplay.ArmyRulesConfig" preserve="all" />
+    <type fullname="CardRaiders.Configs.Gameplay.CardConfig" preserve="all" />
+    <type fullname="CardRaiders.Configs.Gameplay.CombatCatalogConfig" preserve="all" />
+    <type fullname="CardRaiders.Configs.Gameplay.CombatRulesConfig" preserve="all" />
+    <type fullname="CardRaiders.Configs.Gameplay.CraftingRulesConfig" preserve="all" />
+    <type fullname="CardRaiders.Configs.Gameplay.EnemyConfig" preserve="all" />
+    <type fullname="CardRaiders.Configs.Gameplay.ExplorationRulesConfig" preserve="all" />
+    <type fullname="CardRaiders.Configs.Gameplay.FacilityRulesConfig" preserve="all" />
+    <type fullname="CardRaiders.Configs.Gameplay.LootRulesConfig" preserve="all" />
+    <type fullname="CardRaiders.Configs.Gameplay.MetaRulesConfig" preserve="all" />
+    <type fullname="CardRaiders.Configs.Gameplay.ModifierConfig" preserve="all" />
+    <type fullname="CardRaiders.Configs.Gameplay.NoiseRulesConfig" preserve="all" />
+    <type fullname="CardRaiders.Configs.Gameplay.PrologueRulesConfig" preserve="all" />
+    <type fullname="CardRaiders.Configs.Gameplay.RaidConfig" preserve="all" />
+    <type fullname="CardRaiders.Configs.Gameplay.RaidContentConfig" preserve="all" />
+    <type fullname="CardRaiders.Configs.Gameplay.WorldEventRulesConfig" preserve="all" />
+  </assembly>
+  <assembly fullname="Configs.Presentation, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="CardRaiders.Configs.Presentation.AmbientBackgroundConfig" preserve="all" />
+    <type fullname="CardRaiders.Configs.Presentation.CardPresentationConfig" preserve="all" />
+    <type fullname="CardRaiders.Configs.Presentation.LowHealthVeinsConfig" preserve="all" />
+    <type fullname="CardRaiders.Configs.Presentation.MapRoomLightConfig" preserve="all" />
+    <type fullname="CardRaiders.Configs.Presentation.MusicCatalogConfig" preserve="all" />
+    <type fullname="CardRaiders.Configs.Presentation.PresentationCatalogConfig" preserve="all" />
+    <type fullname="CardRaiders.Configs.Presentation.SfxCatalogConfig" preserve="all" />
+    <type fullname="CardRaiders.Configs.Presentation.VfxCatalogConfig" preserve="all" />
+    <type fullname="CardRaiders.Configs.Presentation.AffinityPresentation" preserve="nothing" serialized="true" />
+    <type fullname="CardRaiders.Configs.Presentation.BenchPresentation" preserve="nothing" serialized="true" />
+    <type fullname="CardRaiders.Configs.Presentation.DurabilityLevelPresentation" preserve="nothing" serialized="true" />
+    <type fullname="CardRaiders.Configs.Presentation.DurabilityPresentation" preserve="nothing" serialized="true" />
+    <type fullname="CardRaiders.Configs.Presentation.EnemyPresentation" preserve="nothing" serialized="true" />
+    <type fullname="CardRaiders.Configs.Presentation.EventPresentation" preserve="nothing" serialized="true" />
+    <type fullname="CardRaiders.Configs.Presentation.IconLibrary" preserve="nothing" serialized="true" />
+    <type fullname="CardRaiders.Configs.Presentation.ModifierPresentation" preserve="nothing" serialized="true" />
+    <type fullname="CardRaiders.Configs.Presentation.MusicContext" preserve="nothing" serialized="true" />
+    <type fullname="CardRaiders.Configs.Presentation.MusicTrack" preserve="nothing" serialized="true" />
+    <type fullname="CardRaiders.Configs.Presentation.RarityPresentation" preserve="nothing" serialized="true" />
+    <type fullname="CardRaiders.Configs.Presentation.ResourcePresentation" preserve="nothing" serialized="true" />
+    <type fullname="CardRaiders.Configs.Presentation.RoomCategoryPresentation" preserve="nothing" serialized="true" />
+    <type fullname="CardRaiders.Configs.Presentation.SfxBusGroup" preserve="nothing" serialized="true" />
+    <type fullname="CardRaiders.Configs.Presentation.SfxCue" preserve="nothing" serialized="true" />
+    <type fullname="CardRaiders.Configs.Presentation.SurvivorTalkPresentation" preserve="nothing" serialized="true" />
+    <type fullname="CardRaiders.Configs.Presentation.VfxCue" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.AddressableAssets.Addressables" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AtlasSpriteProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.IAssetBundleResource" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.SceneInstance" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.SceneProvider" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.TextMeshPro, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="TMPro.TextMeshProUGUI" preserve="all" />
+    <type fullname="TMPro.TMP_FontAsset" preserve="all" />
+    <type fullname="TMPro.TMP_InputField" preserve="all" />
+    <type fullname="TMPro.VertexGradient" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.FaceInfo_Legacy" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.FontAssetCreationSettings" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.KerningTable" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_Character" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_FontFeatureTable" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_FontWeightPair" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_InputField/OnChangeEvent" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_InputField/SelectionEvent" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_InputField/SubmitEvent" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_InputField/TextSelectionEvent" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_InputField/TouchScreenKeyboardEvent" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.GlyphAnchorPoint" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.LigatureSubstitutionRecord" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.MarkPositionAdjustment" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.MarkToBaseAdjustmentRecord" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.MarkToMarkAdjustmentRecord" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEditor.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEditor.Audio.AudioMixerSnapshotController" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.AnimationClip" preserve="all" />
+    <type fullname="UnityEngine.Animator" preserve="all" />
+    <type fullname="UnityEngine.AnimatorOverrideController" preserve="all" />
+    <type fullname="UnityEngine.RuntimeAnimatorController" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AudioModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Audio.AudioMixer" preserve="all" />
+    <type fullname="UnityEngine.Audio.AudioMixerGroup" preserve="all" />
+    <type fullname="UnityEngine.AudioClip" preserve="all" />
+    <type fullname="UnityEngine.AudioListener" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Cubemap" preserve="all" />
+    <type fullname="UnityEngine.GameObject" preserve="all" />
+    <type fullname="UnityEngine.LightmapSettings" preserve="all" />
+    <type fullname="UnityEngine.Material" preserve="all" />
+    <type fullname="UnityEngine.Object" preserve="all" />
+    <type fullname="UnityEngine.RectTransform" preserve="all" />
+    <type fullname="UnityEngine.RenderSettings" preserve="all" />
+    <type fullname="UnityEngine.Shader" preserve="all" />
+    <type fullname="UnityEngine.Sprite" preserve="all" />
+    <type fullname="UnityEngine.Texture2D" preserve="all" />
+    <type fullname="UnityEngine.Transform" preserve="all" />
+    <type fullname="UnityEngine.U2D.SpriteAtlas" preserve="all" />
+    <type fullname="UnityEngine.Color" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Color32" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.PersistentCallGroup" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.LayerMask" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rect" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.RectOffset" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Vector2" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Vector2Int" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Vector4" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Vector3" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.ParticleSystemModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.ParticleSystem" preserve="all" />
+    <type fullname="UnityEngine.ParticleSystemRenderer" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.TextRenderingModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Font" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.EventSystems.EventSystem" preserve="all" />
+    <type fullname="UnityEngine.EventSystems.StandaloneInputModule" preserve="all" />
+    <type fullname="UnityEngine.UI.AspectRatioFitter" preserve="all" />
+    <type fullname="UnityEngine.UI.Button" preserve="all" />
+    <type fullname="UnityEngine.UI.CanvasScaler" preserve="all" />
+    <type fullname="UnityEngine.UI.ContentSizeFitter" preserve="all" />
+    <type fullname="UnityEngine.UI.GraphicRaycaster" preserve="all" />
+    <type fullname="UnityEngine.UI.GridLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.HorizontalLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.Image" preserve="all" />
+    <type fullname="UnityEngine.UI.LayoutElement" preserve="all" />
+    <type fullname="UnityEngine.UI.Mask" preserve="all" />
+    <type fullname="UnityEngine.UI.RawImage" preserve="all" />
+    <type fullname="UnityEngine.UI.RectMask2D" preserve="all" />
+    <type fullname="UnityEngine.UI.Scrollbar" preserve="all" />
+    <type fullname="UnityEngine.UI.ScrollRect" preserve="all" />
+    <type fullname="UnityEngine.UI.Slider" preserve="all" />
+    <type fullname="UnityEngine.UI.VerticalLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.AnimationTriggers" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Button/ButtonClickedEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.ColorBlock" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.MaskableGraphic/CullStateChangedEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Navigation" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.ScrollRect/ScrollRectEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Scrollbar/ScrollEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Slider/SliderEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.SpriteState" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.UIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Canvas" preserve="all" />
+    <type fullname="UnityEngine.CanvasGroup" preserve="all" />
+    <type fullname="UnityEngine.CanvasRenderer" preserve="all" />
+  </assembly>
+  <assembly fullname="VContainer, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="VContainer.Unity.LifetimeScope" preserve="all" />
+    <type fullname="VContainer.Unity.ParentReference" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Configs.Presentation.Text">
+    <type fullname="CardRaiders.Configs.Presentation.CardTextData" preserve="nothing" serialized="true" />
+    <type fullname="CardRaiders.Configs.Presentation.KeywordEntry" preserve="nothing" serialized="true" />
+    <type fullname="CardRaiders.Configs.Presentation.ModifierText" preserve="nothing" serialized="true" />
+    <type fullname="CardRaiders.Configs.Presentation.UpgradeOfferData" preserve="nothing" serialized="true" />
+    <type fullname="CardRaiders.Configs.Presentation.UpgradeTextData" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="OdinSerializer">
+    <type fullname="OdinSerializer.SerializationData" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.TextCoreFontEngineModule">
+    <type fullname="UnityEngine.TextCore.FaceInfo" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.Glyph" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.GlyphMetrics" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.GlyphRect" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.LowLevel.GlyphValueRecord" preserve="nothing" serialized="true" />
+  </assembly>
+</linker>
