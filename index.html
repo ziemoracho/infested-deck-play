@@ -66,7 +66,7 @@
 
       // Frame rate: shown in the corner, and used to step the drawn size down on slow machines.
       var running = false, startedAt = 0, frames = 0, shownAt = performance.now(), windowFrames = 0, windowAt = performance.now();
-      var lowWindows = 0, lastFrame = performance.now();
+      var lowWindows = 0, longGaps = 0, lastFrame = performance.now();
       function tick(now) {
         requestAnimationFrame(tick);
         var gap = now - lastFrame;
@@ -78,8 +78,10 @@
           frames = 0;
           shownAt = now;
         }
-        // A long gap is a loading pause or a hidden tab, not a slow machine: start the window again.
-        if (gap > 400 || document.hidden) { windowFrames = 0; windowAt = now; lowWindows = 0; return; }
+        // One or two long gaps are a loading pause, not a slow machine: start the window again.
+        // Three in a row is a machine that really is that slow, and it must still step down.
+        longGaps = gap > 400 ? longGaps + 1 : 0;
+        if (document.hidden || (longGaps > 0 && longGaps < 3)) { windowFrames = 0; windowAt = now; lowWindows = 0; return; }
         windowFrames++;
         if (now - windowAt >= WINDOW_MS) {
           var average = windowFrames * 1000 / (now - windowAt);
